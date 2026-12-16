@@ -13,3 +13,14 @@ body.entry-mode{height:100vh;height:100dvh;min-height:0;overflow:hidden;overscro
 @media(max-height:540px){body.entry-mode{overflow:auto;height:auto;min-height:100dvh}.entry-mode main{height:auto;overflow:visible;padding-bottom:calc(75px + env(safe-area-inset-bottom))}}
 .entry-mode:focus-within main{overflow-y:auto;overscroll-behavior:contain}
 }
+
+/* 1.3 — shared compact visual system across both tabs */
+@media screen {
+body:not(.entry-mode) main{padding:calc(10px + env(safe-area-inset-top)) 16px calc(81px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px}
+header{flex:none;min-height:40px;gap:8px}.brand{gap:8px;min-width:0}.brand img{width:34px;height:34px;border-radius:10px}h1{font-size:15px;line-height:1.2;letter-spacing:0;margin:0}.themes button{width:30px;height:30px;min-height:30px;font-size:20px}
+#journal .intro{margin:8px 0 12px}#journal .intro h2{font-size:23px;letter-spacing:-.4px;margin:0;line-height:1.2}#journal .intro p{font-size:13px;line-height:1.35;margin-top:5px}
+#journal .panel{padding:14px;border-radius:20px;margin:0 0 12px;box-shadow:none}#journal .pair{gap:10px;align-items:start}#journal .pair>label{display:block;position:static;font-size:14px;font-weight:600;line-height:20px;letter-spacing:0}#journal .pair input:not([type=file]){height:46px;min-height:46px;max-height:46px;margin-top:5px;padding:8px;font-size:16px;font-weight:500;letter-spacing:0;line-height:normal;border-radius:12px}#journal .filters .pair+.pair{margin-top:12px}#journal .pair>button{height:auto;min-height:44px;font-size:15px;padding:8px 4px;border-radius:12px}
+#journal .tablepanel{padding:0;overflow:hidden}#journal .tablepanel th{font-size:13px;padding:10px 2px;line-height:1.3}#journal .tablepanel th small{font-size:11px;letter-spacing:0}#journal .tablepanel td{font-size:13px;padding:10px 2px}#journal .tablepanel td:first-child{font-size:clamp(10px,3vw,13px)}#journal .tablepanel .hint{padding:10px 12px}#journal #empty{font-size:14px;margin:0;padding:16px 8px}#journal .hint,footer,#status{font-size:13px;line-height:1.35;margin:0}#journal .backup h3{font-size:15px;margin:0 0 8px}#journal .backup .pair{margin-top:12px}
+nav{height:calc(65px + env(safe-area-inset-bottom));padding:8px 16px calc(8px + env(safe-area-inset-bottom))}nav button{font-size:15px}
+@media(max-height:700px){body:not(.entry-mode) main{gap:5px;padding-top:calc(5px + env(safe-area-inset-top))}#journal .intro{margin:4px 0 7px}#journal .panel:not(.tablepanel){padding:10px}#journal .pair input:not([type=file]){height:42px;min-height:42px;max-height:42px;margin-top:3px}}
+}
